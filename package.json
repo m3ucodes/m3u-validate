@@ -1,0 +1,53 @@
+{
+  "name": "m3u-validate",
+  "version": "0.1.0",
+  "description": "Parse and validate M3U / M3U8 IPTV playlists: #EXTINF syntax, quotes, URLs, duplicates and dead streams. Zero dependencies, with a CLI.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "m3u-validate": "bin/m3u-validate.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "m3u",
+    "m3u8",
+    "iptv",
+    "playlist",
+    "extinf",
+    "validator",
+    "linter",
+    "parser",
+    "hls",
+    "epg",
+    "cli"
+  ],
+  "homepage": "https://m3u.codes/tools/m3u-validator/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/m3ucodes/m3u-validate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/m3ucodes/m3u-validate/issues"
+  },
+  "author": "M3U.codes (https://m3u.codes)",
+  "license": "MIT",
+  "sideEffects": false
+}
