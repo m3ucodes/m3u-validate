@@ -17,8 +17,8 @@ Prefer a browser? The same checks run in the free online
 ## Install
 
 ```sh
-npm install m3u-validate        # library
-npx m3u-validate playlist.m3u   # CLI, no install
+npm install github:m3ucodes/m3u-validate        # library
+npx github:m3ucodes/m3u-validate playlist.m3u   # CLI, no install
 ```
 
 Node 18 or newer. The package is ESM (`import`).
